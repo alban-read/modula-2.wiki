@@ -17,13 +17,14 @@ Change at least the file name; replace Alien with the machine name of your syste
 
 ## Hints
 
-I had to increase the memory in the project heap limits to get everything to compile; I doubled it generally.
+I had to increase the memory in the project heap limits to get everything to compile.
 
-The heap limits were set to 12MB I think in the project files; setting them to 128MB or much higher is harmless when you have Gigabytes of memory in a PC; and these are limits; the settings in the source code are so low; the samples do not all compile; so it is worth increasing them.
+The heap limits were set very low (to 12MB I think) in the project files; setting them to 128MB or much higher is harmless when you have Gigabytes of memory lurking unused in a PC; and these are limits not fixed; the settings in the source code are so low that the samples do not all compile; so it is well worth increasing them.
 
 
-Alternative plan: (for 2..3) Unzip the XDS zip folder from this repo; that contains the SDK and NASM; add that to your path.
-I tend to use the compilers in the XDS folder to compile new compilers in the XDS folder.
+Alternative plan: (for 2..3) Unzip the XDS zip folder from this repo; that contains the SDK and NASM files; and updated project settings; add that to your path instead.
+
+I tend to use the compilers in the XDS folder to compile _new compilers in the XDS folder._
 Or more often compile something else.
 
 Testing path etc.
