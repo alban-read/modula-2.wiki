@@ -45,8 +45,32 @@ You can run that.
 
 
 
+![](https://github.com/alban-read/modula-2/blob/master/assets/Mandset.png)
 
+## compile using C translation
 
+We just compiled using the native x86 compiler; the process is the same to use the C translation.
+
+Use the xm command instead.
+
+Clear the old file.
+
+```text
+del *.exe
+del *.c
+del *.obj
+```
+
+Compile with xm command
+
+```
+xm =make mandset.mod
+```
+The compiler will produce a C file; then use the visual C compiler to make an exe file.
+
+It will be considerably larger (and it seems slower) than the native file produced last time.
+
+However it will work the same; and the concept with ansi C is that it is portable to most operating systems.
 
 
 
