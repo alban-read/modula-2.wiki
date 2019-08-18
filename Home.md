@@ -1,6 +1,7 @@
 Welcome to a modula-2 wiki
 
 The compilers found here were created by Excelsior in Russia these are Copyright 1991-2019 Excelsior, LLC.
+XDS (eXtensible Development System) is a framework on which base several compilers have been developed.
 
 The Excelsior team; kindly open sourced their famous XDS modula-2 and oberon-2 optimising compilers.
 
