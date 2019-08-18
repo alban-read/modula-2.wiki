@@ -1,5 +1,10 @@
 Welcome to the modula-2 XDS wiki
 
+The Excelsior team; kindly open sourced their famous XDS modula-2 and oberon-2 optimizing compilers.
+
+That means you can use them confident in the knowlege that if you need to change something; (and you can figure out how); the source code is there for you.  You do not need to do this; since the 2.6 binary version that comes with the new IDE works perfectly well.  If you need that extra assurance or want to add new features; or port them to another platform; it is always good to be able to recompile your compilers.
+
+
 ## compile and build it.
 
 1. Edit modula-2\.config\.Config-Alien.bsc and   modula-2\.config\.env-Alien.bsc 
