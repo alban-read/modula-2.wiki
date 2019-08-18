@@ -1,0 +1,32 @@
+Welcome to the modula-2 XDS wiki
+
+Build it.
+
+1. Edit modula-2\.config\.Config-Alien.bsc and   modula-2\.config\.env-Alien.bsc 
+Change at least the file name; replace Alien with the machine name of your system.
+
+2. Unzip binary SDK from https://github.com/excelsior-oss/xds-ide/releases and install it
+
+3. Set your path to include the SDK bin; and set include and lib to point at the MSVC SDK.
+
+3. Download and install NASM
+
+4. Select the 8.1 SDK e.g. "%ProgramFiles(x86)%\Microsoft Visual Studio 14.0\VC\vcvarsall.bat" x86 8.1
+
+5. Run the script xdswork.bat
+
+
+Alternative (2..3) Unzip the XDS zip folder from this repo; that contains the SDK and NASM; add that to your path.
+I tend to use the compilers in the XDS folder to compile new compilers in the XDS folder.
+Or more often compile something else.
+
+Testing path etc.
+
+If you type xc or xm you should get the version displayed.
+
+
+
+
+
+
+
