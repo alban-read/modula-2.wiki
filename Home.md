@@ -15,8 +15,14 @@ Change at least the file name; replace Alien with the machine name of your syste
 
 5. Run the script xdswork.bat
 
+## Hints
 
-Alternative (2..3) Unzip the XDS zip folder from this repo; that contains the SDK and NASM; add that to your path.
+I had to increase the memory in the project heap limits to get everything to compile; I doubled it generally.
+
+The heap limits are set to 12MB I think in the project files.; setting them to 128MB or mucch higher is harmless when you have Gigabytes in a PC.
+
+
+Alternative plan: (for 2..3) Unzip the XDS zip folder from this repo; that contains the SDK and NASM; add that to your path.
 I tend to use the compilers in the XDS folder to compile new compilers in the XDS folder.
 Or more often compile something else.
 
