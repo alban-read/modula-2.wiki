@@ -22,7 +22,7 @@ I had to increase the memory in the project heap limits to get everything to com
 The heap limits were set very low (to 12MB I think) in the project files; setting them to 128MB or much higher is harmless when you have Gigabytes of memory lurking unused in a PC; and these are limits not fixed; the settings in the source code are so low that the samples do not all compile; so it is well worth increasing them.
 
 
-Alternative plan: (for 2..3) Unzip the XDS zip folder from this repo; that contains the SDK and NASM files; and updated project settings; add that to your path instead.
+Alternative plan: (for steps 2..3) Unzip the XDS zip folder from this repo; that contains the SDK and NASM files; and updated project settings; add that to your path instead; and use that to recompile itself.
 
 I tend to use the compilers in the XDS folder to compile _new compilers in the XDS folder._
 Or more often compile something else.
