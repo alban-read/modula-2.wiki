@@ -1,6 +1,6 @@
 Welcome to the modula-2 XDS wiki
 
-Build it.
+## compile and build it.
 
 1. Edit modula-2\.config\.Config-Alien.bsc and   modula-2\.config\.env-Alien.bsc 
 Change at least the file name; replace Alien with the machine name of your system.
@@ -23,6 +23,21 @@ Or more often compile something else.
 Testing path etc.
 
 If you type xc or xm you should get the version displayed.
+
+e.g. 
+
+```text
+O2/M2 development system v2.51 TS  (c) 1991-2010 Excelsior, LLC. (build 18.08.2019)
+
+Configuration:
+
+   Front end:             Modula-2 v2.40
+
+   Back end:              x86, v1.51
+
+...
+```
+
 
 
 
