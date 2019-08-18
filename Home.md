@@ -1,14 +1,18 @@
-Welcome to the modula-2 XDS wiki
+Welcome to a modula-2 wiki
 
-The Excelsior team; kindly open sourced their famous XDS modula-2 and oberon-2 optimizing compilers.
+The Excelsior team; kindly open sourced their famous XDS modula-2 and oberon-2 optimising compilers.
 
-That means you can use them confident in the knowlege that if you need to change something; (and you can figure out how); the source code is there for you.  You do not need to do this; since the 2.6 binary version that comes with the new IDE works perfectly well.  If you need that extra assurance or want to add new features; or port them to another platform; it is always good to be able to recompile your compilers.
+That means you can use them confidently in the knowledge that if you need to change something; (and you can figure out how to do that); the source code is there for you.  You do not need to do this; since the 2.6 binary version that comes with the new Eclipse IDE works perfectly well.  if you just want to write an application; Excelsior put everything needed in the release here.
+
+https://github.com/excelsior-oss/xds-ide/releases
+
+If you want to add new features; or port the compilers to another platform; it is always good to be able to recompile your compilers. 
 
 
-## compile and build it.
+## compile and build the XDS compilers on Windows 10.
 
-1. Edit modula-2\.config\.Config-Alien.bsc and   modula-2\.config\.env-Alien.bsc 
-Change at least the file name; replace Alien with the machine name of your system.
+1. Edit the config and environment files: modula-2\.config\.Config-Alien.bsc and   modula-2\.config\.env-Alien.bsc 
+Change at least the file name; replace -THING with - {the machine name of your system}.
 
 2. Unzip binary SDK from https://github.com/excelsior-oss/xds-ide/releases and install it
 
