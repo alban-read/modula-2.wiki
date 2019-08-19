@@ -1,6 +1,6 @@
 ## Debug 
 
-XDS includes the xd debugger.
+XDS includes the **xd debugger**
 
 Usage: xd exename
 
